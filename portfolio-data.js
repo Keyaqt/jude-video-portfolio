@@ -1,5 +1,17 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    id: 'skeleton-liver-3d',
+    title: 'Skeleton Liver Ad — 3D Animation',
+    originalFilename: 'Skeleton_Animation.mp4',
+    category: '3D Animation',
+    subcategory: '3D Animated Supplement Ad',
+    duration: '0:40',
+    preview: 'previews/skeleton-liver-3d.mp4',
+    video: 'skeleton-liver-3d.mp4',
+    thumbnail: 'skeleton-liver-3d.jpg',
+    description: 'Pixar-style 3D skeleton character ad for an astaxanthin liver supplement: a backyard BBQ hook, macro journeys inside the liver and cells, word-by-word captions, and a before/after payoff.'
+  },
+  {
     id: 'sunscreen',
     title: 'Sunscreen UGC',
     originalFilename: 'Sunscreen.mp4',
