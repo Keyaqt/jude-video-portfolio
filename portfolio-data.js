@@ -1,9 +1,21 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    id: '2d-drama-ad',
+    title: '2D Animated Drama Ad',
+    originalFilename: '2D_Adult_Animation.mp4',
+    category: 'Animation',
+    subcategory: '2D Animated Drama Ad',
+    duration: '1:00',
+    preview: '2d-drama-ad-preview.mp4',
+    video: '2d-drama-ad.mp4',
+    thumbnail: '2d-drama-ad.jpg',
+    description: 'Adult 2D animated drama ad with a sticky \u201cNah! Dad was diabolical for this\u2026\u201d hook banner, family-conflict storyline, character close-ups, and word-by-word captions.'
+  },
+  {
     id: 'skeleton-liver-3d',
     title: 'Skeleton Liver Ad — 3D Animation',
     originalFilename: 'Skeleton_Animation.mp4',
-    category: '3D Animation',
+    category: 'Animation',
     subcategory: '3D Animated Supplement Ad',
     duration: '0:40',
     preview: 'previews/skeleton-liver-3d.mp4',
