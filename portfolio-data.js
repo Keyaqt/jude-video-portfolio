@@ -3,7 +3,7 @@ window.PORTFOLIO_PROJECTS = [
     id: 'saint-row-song-ad',
     title: 'Saint Row — 3D Animated Song Ad',
     originalFilename: 'AI_SONG_AD.mp4',
-    category: 'Animation',
+    category: 'AI Song Ad',
     subcategory: '3D Animated Song Ad',
     duration: '1:17',
     preview: 'saint-row-song-ad-preview.mp4',
