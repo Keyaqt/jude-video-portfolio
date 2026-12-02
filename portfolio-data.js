@@ -1,5 +1,17 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    id: 'saint-row-song-ad',
+    title: 'Saint Row — 3D Animated Song Ad',
+    originalFilename: 'AI_SONG_AD.mp4',
+    category: 'Animation',
+    subcategory: '3D Animated Song Ad',
+    duration: '1:17',
+    preview: 'saint-row-song-ad-preview.mp4',
+    video: 'saint-row-song-ad.mp4',
+    thumbnail: 'saint-row-song-ad.jpg',
+    description: 'Pixar-style 3D song ad for Saint Row Secret Obsession body butter: a heartbreak-to-glow-up story told line by line, with fast cuts, product close-ups, day-by-day transformation beats and word-by-word captions.'
+  },
+  {
     id: '2d-drama-ad',
     title: '2D Animated Drama Ad',
     originalFilename: '2D_Adult_Animation.mp4',
