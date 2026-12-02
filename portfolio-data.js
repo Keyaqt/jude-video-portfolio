@@ -108,6 +108,18 @@ window.PORTFOLIO_PROJECTS = [
     description: 'Talking-head UGC with a sticky headline banner, keyword-highlighted captions, and lifestyle B-roll cutaways.'
   },
   {
+    id: 'fragrance-drama-ad',
+    title: '26 Years — Fragrance Drama Ad',
+    originalFilename: 'AI_Dramaa.mp4',
+    category: 'AI Drama',
+    subcategory: 'AI Drama Ad',
+    duration: '1:00',
+    preview: 'fragrance-drama-ad-preview.mp4',
+    video: 'fragrance-drama-ad.mp4',
+    thumbnail: 'fragrance-drama-ad.jpg',
+    description: 'AI drama ad about a husband of twenty-six years whose new fragrance gets everyone at work talking but not his wife: cinematic home, office and boutique scenes, emotional close-ups and word-by-word captions.'
+  },
+  {
     id: 'penthouse-secret-drama',
     title: 'Franky Shaw Inspo',
     originalFilename: 'Franky_Shaw_Inspo.mp4',
