@@ -12,6 +12,18 @@ window.PORTFOLIO_PROJECTS = [
     description: 'Pixar-style 3D song ad for Saint Row Secret Obsession body butter: a heartbreak-to-glow-up story told line by line, with fast cuts, product close-ups, day-by-day transformation beats and word-by-word captions.'
   },
   {
+    id: 'swarva-3d-ad',
+    title: 'Swarva — 3D Animated Ad',
+    originalFilename: 'Swarva_Final_v.0_1.mp4',
+    category: 'Animation',
+    subcategory: '3D Animated Body Care Ad',
+    duration: '0:28',
+    preview: 'swarva-3d-ad-preview.mp4',
+    video: 'swarva-3d-ad.mp4',
+    thumbnail: 'swarva-3d-ad.jpg',
+    description: 'Pixar-style 3D ad for Swarva aimed at women over 60: a “Your shower isn’t enough anymore” hook, family and senior-living story beats, a bathroom product reveal and word-by-word captions.'
+  },
+  {
     id: '2d-drama-ad',
     title: '2D Animated Drama Ad',
     originalFilename: '2D_Adult_Animation.mp4',
