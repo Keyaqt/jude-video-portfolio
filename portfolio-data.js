@@ -132,6 +132,18 @@ window.PORTFOLIO_PROJECTS = [
     description: 'Talking-head UGC with a sticky headline banner, keyword-highlighted captions, and lifestyle B-roll cutaways.'
   },
   {
+    id: 'mother-daughter-drama',
+    title: 'Nothing Fits — Mother & Daughter Drama Ad',
+    originalFilename: 'drama.mp4',
+    category: 'AI Drama',
+    subcategory: 'AI Drama Ad',
+    duration: '0:48',
+    preview: 'mother-daughter-drama-preview.mp4',
+    video: 'mother-daughter-drama.mp4',
+    thumbnail: 'mother-daughter-drama.jpg',
+    description: 'AI drama ad built on a mother and daughter getting ready for a big day when nothing fits: a scroll-stopping surreal hook, bedroom and mirror scenes, emotional close-ups and word-by-word captions.'
+  },
+  {
     id: 'fragrance-drama-ad',
     title: '26 Years — Fragrance Drama Ad',
     originalFilename: 'AI_Dramaa.mp4',
